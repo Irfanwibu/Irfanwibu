@@ -61,7 +61,7 @@
 ## 🎧 Spotify
 
 <p align="center">
-  <img src="https://spotify-widget.rizkiku683.workers.dev" alt="Spotify recently played" />
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31uwhrh63x2w5lejpflpwloj7dlu&theme=tokyonight&unique=1&duration=1&album=1&footer=wave" alt="Spotify recently played" />
 </p>
 
 ---
