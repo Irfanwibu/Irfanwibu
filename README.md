@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://instagram.com/ikykunnnn"><img src="https://img.shields.io/badge/Instagram-%40ikykunnnn-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://www.tiktok.com/@rakasinta0"><img src="https://img.shields.io/badge/TikTok-%40rakasinta0-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <a href="https://www.tiktok.com/@irfanyanto9"><img src="https://img.shields.io/badge/TikTok_Pribadi-%40irfanyanto9-FF0050?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok pribadi" /></a>
   <a href="https://sankawibu.ikzir.my.id"><img src="https://img.shields.io/badge/Website-sankawibu.ikzir.my.id-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <img src="https://komarev.com/ghpvc/?username=Irfanwibu&label=Profile%20views&color=ff79c6&style=for-the-badge" alt="profile views" />
 </p>
@@ -25,6 +26,7 @@
 - 💚 **Loves:** タツマキ (Tatsumaki) ❤️ ω ❤️, anime, manga
 - 🎵 **Favourite song:** Fly Me to the Moon
 - 🎧 **Hobbies:** nonton anime & baca manga sambil dengerin musik
+- 🐙 **Akun GitHub:** ini akun keduaku — akun utamanya [@rizkiwibu](https://github.com/rizkiwibu)
 - ⚡ **Fun fact:** katanya bukan programmer, tapi server-nya jalan terus 24/7
 
 ## 🚀 Yang Lagi Kubangun
