@@ -58,6 +58,12 @@
   <img src="https://raw.githubusercontent.com/Irfanwibu/Irfanwibu/output/github-contribution-grid-snake-dark.svg" alt="snake contribution graph" />
 </p>
 
+## 🎧 Spotify
+
+<p align="center">
+  <img src="https://spotify-widget.rizkiku683.workers.dev" alt="Spotify recently played" />
+</p>
+
 ---
 
 <p align="center"><i>🌙 Fly me to the moon, let me play among the stars…</i></p>
